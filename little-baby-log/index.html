@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>リトルベビーログ</title>
+  <title>リトルベビーログ | 早産児向けの育児記録アプリ</title>
+  <meta name="description" content="早産児向けの育児記録アプリ。修正月齢がカレンダーでわかる。その日の記録を写真付きで残せて、体重・身長・頭囲を成長曲線で見られます。iPhone専用。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700&display=swap" rel="stylesheet">
@@ -40,8 +41,57 @@
     .tagline {
       font-size: 14px;
       color: #7f9488;
-      margin: 0 0 40px;
+      margin: 0 0 28px;
       line-height: 1.6;
+    }
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 44px 0 16px;
+      color: #5fa88f;
+    }
+    .badge { display: inline-block; }
+    .badge img { height: 48px; width: auto; display: block; }
+    .platform-note {
+      font-size: 13px;
+      color: #6b8076;
+      margin: 10px 0 28px;
+    }
+    .shots {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding: 24px;
+      margin: 0 -24px;
+      padding: 4px 24px 16px;
+    }
+    .shots img {
+      flex: none;
+      width: 210px;
+      height: auto;
+      border-radius: 18px;
+      box-shadow: 0 6px 16px rgba(95, 168, 143, 0.15);
+      scroll-snap-align: start;
+    }
+    .features {
+      list-style: none;
+      margin: 0;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 6px 16px rgba(95, 168, 143, 0.15);
+      text-align: left;
+      line-height: 1.6;
+    }
+    .features li + li { margin-top: 14px; }
+    .features b { display: block; }
+    .features span { font-size: 14px; color: #6b8076; }
+    .note {
+      font-size: 13px;
+      line-height: 1.7;
+      color: #6b8076;
+      margin: 20px 0 0;
     }
     .link-list {
       list-style: none;
@@ -92,7 +142,28 @@
   <div class="container">
     <img class="app-icon" src="../assets/little-baby-log-icon.png" alt="リトルベビーログ">
     <h1>リトルベビーログ</h1>
-    <p class="tagline">早産・NICU経験のある赤ちゃんの成長を記録するアプリ</p>
+    <p class="tagline">早産児向けの育児記録アプリ。<br>修正月齢がカレンダーでわかる</p>
+
+    <a class="badge" href="https://apps.apple.com/jp/app/id6762253761"><img src="assets/app-store-badge-ja.svg" alt="App Storeでダウンロード"></a>
+    <p class="platform-note">iPhone専用です</p>
+
+    <div class="shots" tabindex="0" role="group" aria-label="アプリの画面">
+      <img src="assets/screen-diary.jpg" alt="写真付きの記録の画面" width="480" height="1044">
+      <img src="assets/screen-calendar.jpg" alt="カレンダーの画面" width="480" height="1044">
+      <img src="assets/screen-growth.jpg" alt="成長曲線の画面" width="480" height="1044">
+      <img src="assets/screen-list.jpg" alt="記録一覧の画面" width="480" height="1044">
+      <img src="assets/screen-export.jpg" alt="記録をカードにした画像" width="480" height="1044">
+    </div>
+
+    <h2>できること</h2>
+    <ul class="features">
+      <li><b>カレンダーに修正月齢が出る</b><span>出生日と出産予定日から、暦月齢と一緒に表示します。</span></li>
+      <li><b>その日の記録を写真付きで残せる</b><span>毎日の出来事を、あとからカレンダーで見返せます。</span></li>
+      <li><b>体重・身長・頭囲を成長曲線で見られる</b><span>基準線の出典：こども家庭庁「令和5年乳幼児身体発育調査」</span></li>
+    </ul>
+    <p class="note">修正月齢や成長曲線は参考値です。医療上の判断は、医師・専門家にご相談ください。</p>
+
+    <h2>その他</h2>
 
     <ul class="link-list">
       <li class="link-item">
@@ -120,6 +191,13 @@
         <a href="oss-licenses/index.html">
           <span class="link-icon">🧩</span>
           <span class="link-text">オープンソースライセンス</span>
+          <span class="arrow">›</span>
+        </a>
+      </li>
+      <li class="link-item">
+        <a href="links/index.html">
+          <span class="link-icon">🧸</span>
+          <span class="link-text">おすすめの育児アプリ</span>
           <span class="arrow">›</span>
         </a>
       </li>
